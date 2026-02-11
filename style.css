@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle, #1a001a, #000);
+  color: white;
+  text-align: center;
+  overflow: hidden;
+}
+
+.pantalla {
+  display: none;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.activa {
+  display: block;
+}
+
+h1, h2 {
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 1.1em;
+  margin-bottom: 25px;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 1em;
+  border: none;
+  border-radius: 25px;
+  background: #ff4d6d;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff1f4b;
+}
+
+/* NIVEL 1 */
+#juego {
+  position: relative;
+  width: 100%;
+  height: 60vh;
+  overflow: hidden;
+}
+
+.corazon {
+  position: absolute;
+  font-size: 30px;
+  cursor: pointer;
+  animation: caer 4s linear;
+}
+
+@keyframes caer {
+  from { top: -40px; }
+  to { top: 100%; }
+}
+
+/* FINAL */
+.corazon-latiendo {
+  font-size: 80px;
+  margin-top: 30px;
+  animation: latido 1s infinite;
+}
+
+@keyframes latido {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.3); }
+  100% { transform: scale(1); }
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Para mi princesa hermosa ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- INICIO -->
+  <section id="inicio" class="pantalla activa">
+    <h1>Hola, mi princesa hermosa 💖</h1>
+    <p>
+      Preparé este pequeño juego solo para ti.<br>
+      No es solo un juego… es lo que siento por ti.
+    </p>
+    <button onclick="comenzarJuego()">Comenzar</button>
+  </section>
+
+  <!-- NIVEL 1 -->
+  <section id="nivel1" class="pantalla">
+    <h2>Atrapa los corazones ❤️</h2>
+    <p>Corazones: <span id="contador">0</span> / 10</p>
+    <div id="juego"></div>
+  </section>
+
+  <!-- NIVEL 2 -->
+  <section id="nivel2" class="pantalla">
+    <h2>Responde con el corazón 💕</h2>
+    <p id="pregunta"></p>
+    <div class="botones">
+      <button onclick="responder()">Sí 💖</button>
+      <button onclick="responder()">Obvio 😍</button>
+    </div>
+  </section>
+
+  <!-- FINAL -->
+  <section id="final" class="pantalla">
+    <h2>Para ti, mi princesa hermosa 👑</h2>
+    <p id="carta"></p>
+    <div class="corazon-latiendo">❤️</div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
